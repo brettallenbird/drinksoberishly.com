@@ -6,7 +6,7 @@ https://www.amazon.com/dp/B0HQFQPNTW
 
 GitHub Pages serves `go/<slug>/index.html` at `https://drinksoberishly.com/go/<slug>/`. The same path without a trailing slash redirects to that address, then the page continues on to Amazon. Either form works.
 
-These pages use `noindex`. This repo has no sitemap. If you add one later, leave `/go/` out of it.
+These pages use `noindex`. The site sitemap should list only public pages, not `/go/`.
 
 ## Slugs
 
@@ -30,5 +30,5 @@ These pages use `noindex`. This repo has no sitemap. If you add one later, leave
 
 1. Copy a folder, for example `go/clubsoda`, to `go/<newslug>`.
 2. Keep the new slug lowercase.
-3. Leave `index.html` as it is. Every placement uses the same Amazon address.
+3. Copy `index.html`, then set `utm_source` in the Amazon URL to the new slug. The destination stays the same Kindle page; only the source tag changes.
 4. Add the new slug to the list above.
